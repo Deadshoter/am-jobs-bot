@@ -91,15 +91,24 @@
 "tg:aff_search/9206": 1796393149.1024835,
 "fp:f630135796e328d02714645abfb8bd01a0c555ce": 1796393149.1024835,
 "tg:aff_search/9207": 1796396817.3632674,
-"fp:c42d02782fbd93e8aef0acf038128d190365b5af": 1796396817.3632674
+"fp:c42d02782fbd93e8aef0acf038128d190365b5af": 1796396817.3632674,
+"tg:reg2bet/11693": 1796454435.3952918,
+"fp:cf8fc28332b9b97ae6f14a2497d212e171c402db": 1796454435.3952918,
+"tg:reg2bet/11696": 1796454435.3959355,
+"fp:ccfb241dd94c732422f0c2c73e3d14d9f07eeb01": 1796454435.3959355
 },
-"queue": [],
+"queue": [
+{
+"ts": 1796454087.0,
+"post": "💼 <b>Вакансия: Affiliate Manager</b>\n\nAffiliate Manager. Работа в iGaming\n\nРекрутер: @ivekissedmermaid\n\nWork mode: Remote\n\n4+ years in iGaming: Tier-1/Tier-2 GEO (DE, GR, ES, NL), affiliate acquisition and onboarding, scaling partners to target ROI, traffic quality analysis, KPI management, growth-hacking. English B2+\n\nНайти все вакансии:\n#r2bwork@reg2bet\n\n#вакансия #affiliate_manager"
+}
+],
 "sites_ready": [
 "Djinni",
 "Robota.ua"
 ],
 "day": "2026-12-05",
-"posted_today": 0,
+"posted_today": 1,
 "posted": [
 {
 "ts": 1795619223.7139187,
@@ -2434,6 +2443,49 @@
 "этапах",
 "эффективно"
 ]
+},
+{
+"ts": 1796454445.9865894,
+"w": [
+"@irina_trafmasters",
+"@reg2bet",
+"affiliate",
+"igaming",
+"manager",
+"mena",
+"mode",
+"remote",
+"senior",
+"work",
+"анализа",
+"афиилиат",
+"больничные",
+"бонусы",
+"вакансии",
+"вакансия",
+"все",
+"дней",
+"есть",
+"лет",
+"менеджер",
+"метрик",
+"найти",
+"овновным",
+"окупаемости",
+"опыт",
+"отпуска",
+"партнеров",
+"позиции",
+"понимание",
+"пулом",
+"работа",
+"работе",
+"рекрутер",
+"рост",
+"своей",
+"ставка",
+"трафика"
+]
 }
 ],
 "recent": [
@@ -4215,6 +4267,84 @@
 "экспертизой",
 "этапах",
 "эффективно"
+]
+},
+{
+"ts": 1796454435.3952856,
+"w": [
+"@ivekissedmermaid",
+"@reg2bet",
+"acquisition",
+"affiliate",
+"analysis",
+"and",
+"english",
+"geo",
+"growth",
+"hacking",
+"igaming",
+"kpi",
+"management",
+"manager",
+"mode",
+"onboarding",
+"partners",
+"quality",
+"remote",
+"roi",
+"scaling",
+"target",
+"tier",
+"traffic",
+"work",
+"years",
+"вакансии",
+"все",
+"найти",
+"работа",
+"рекрутер"
+]
+},
+{
+"ts": 1796454435.3959305,
+"w": [
+"@irina_trafmasters",
+"@reg2bet",
+"affiliate",
+"igaming",
+"manager",
+"mena",
+"mode",
+"remote",
+"senior",
+"work",
+"анализа",
+"афиилиат",
+"больничные",
+"бонусы",
+"вакансии",
+"все",
+"дней",
+"есть",
+"лет",
+"менеджер",
+"метрик",
+"найти",
+"овновным",
+"окупаемости",
+"опыт",
+"отпуска",
+"партнеров",
+"позиции",
+"понимание",
+"пулом",
+"работа",
+"работе",
+"рекрутер",
+"рост",
+"своей",
+"ставка",
+"трафика"
 ]
 }
 ]
