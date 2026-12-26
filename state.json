@@ -87,7 +87,9 @@
 "tg:reg2bet/11908": 1797664124.6519206,
 "fp:e14c9d09c0b0b55a228248c926873b3bd0a5cf3b": 1797664124.6519206,
 "tg:Arbitrazh_vakansii_rabota/10432": 1797878109.936394,
-"fp:be72d906723a2008d2d77cdec67b09eb272a63c7": 1797878109.936394
+"fp:be72d906723a2008d2d77cdec67b09eb272a63c7": 1797878109.936394,
+"tg:reg2bet/12010": 1798268512.648567,
+"fp:cfab3d7271edb87bd21dd335a07cf7a0dbc8e113": 1798268512.648567
 },
 "queue": [],
 "sites_ready": [
@@ -95,7 +97,7 @@
 "Robota.ua"
 ],
 "day": "2026-12-26",
-"posted_today": 0,
+"posted_today": 1,
 "posted": [
 {
 "ts": 1797231744.7933922,
@@ -415,6 +417,39 @@
 "фиксированная",
 "финансового",
 "языке"
+]
+},
+{
+"ts": 1798268523.6896045,
+"w": [
+"@jenny_bo80",
+"@reg2bet",
+"acquisition",
+"affiliate",
+"and",
+"app",
+"english",
+"europe",
+"geos",
+"growth",
+"hacking",
+"igaming",
+"licenses",
+"manager",
+"mode",
+"onboarding",
+"product",
+"remote",
+"tier",
+"white",
+"work",
+"years",
+"вакансии",
+"вакансия",
+"все",
+"найти",
+"работа",
+"рекрутер"
 ]
 }
 ],
@@ -1120,6 +1155,38 @@
 "фиксированная",
 "финансового",
 "языке"
+]
+},
+{
+"ts": 1798268512.6485605,
+"w": [
+"@jenny_bo80",
+"@reg2bet",
+"acquisition",
+"affiliate",
+"and",
+"app",
+"english",
+"europe",
+"geos",
+"growth",
+"hacking",
+"igaming",
+"licenses",
+"manager",
+"mode",
+"onboarding",
+"product",
+"remote",
+"tier",
+"white",
+"work",
+"years",
+"вакансии",
+"все",
+"найти",
+"работа",
+"рекрутер"
 ]
 }
 ]
